@@ -26,11 +26,12 @@
 
 | Project | What it does | Tech |
 |---|---|---|
-| 🛡️ **PhishGuard AI** | Detects phishing URLs using machine learning | Python, scikit-learn |
+| 🛡️ **PhishGuard AI** | Explainable ML platform that detects phishing URLs and shows why | Python, ML, FastAPI, React |
 | 🧪 **Explainable Molecular Property Prediction** | GIN model on MUTAG, explained with SubgraphX | PyTorch Geometric, Streamlit |
 | 💵 **Fake Indian Currency Detection** | CNN that classifies real vs. fake notes | TensorFlow/Keras, Streamlit |
 | 📊 **Student Performance Prediction** | Predicts academic performance from student data | Python, Pandas, scikit-learn |
-| ⚙️ **OS ResourceGuard** | Simulator for deadlock handling & memory management | Python |
+| ⚙️ **ResourceGuard** | Banker's Algorithm advisor that explains unsafe requests and suggests safe ones | React, TypeScript, Tailwind |
+| 🌾 **GRAMAI** (SIH 2026) | AI business advisory for rural micro-entrepreneurs, built as team lead | React, React Native, FastAPI |
 | 🛰️ **CropSense** | Satellite-based crop monitoring for e-governance | Python, Remote Sensing |
 
 > 📌 Repositories are being uploaded. Check my pinned repos below!
